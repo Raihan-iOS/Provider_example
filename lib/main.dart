@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:provider_example/provider%20controller/counter_controller.dart';
 import 'package:provider_example/provider%20controller/theme_provide_controller.dart';
-
 import 'home_page.dart';
 
 void main() {
@@ -18,7 +17,6 @@ class MyApp extends StatelessWidget {
     return  MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_)=> ThemeProvider()),
-
         ChangeNotifierProvider(create:(_)=> CounterProvider()),
       ],
       child: Consumer<ThemeProvider>(

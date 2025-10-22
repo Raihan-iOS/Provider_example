@@ -40,7 +40,6 @@ class SecondPage extends StatelessWidget {
                 }, icon: Icon(Icons.remove)),
               ],
             ),
-
           ],
         )
       ),
