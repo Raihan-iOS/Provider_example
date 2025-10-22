@@ -18,6 +18,7 @@ class MyApp extends StatelessWidget {
     return  MultiProvider(
       providers: [
         ChangeNotifierProvider(create: (_)=> ThemeProvider()),
+
         ChangeNotifierProvider(create:(_)=> CounterProvider()),
       ],
       child: Consumer<ThemeProvider>(
